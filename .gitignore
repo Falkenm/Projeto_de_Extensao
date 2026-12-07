@@ -1,0 +1,14 @@
+# Compilados
+out/
+*.class
+
+# Dados locais gerados pelo programa
+data/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
